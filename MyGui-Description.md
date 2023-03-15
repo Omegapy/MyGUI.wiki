@@ -136,7 +136,7 @@ Menus
 
     The default font is raylib font.
 
-    The menu bars untilize the ButtonR class.
+    The menu bars utilize the ButtonR class.
 
 */
 MenuR menu;
@@ -167,7 +167,7 @@ MenuR menu;
 
     The default font is raylib font.
 
-    The menu bars untilize the ButtonO class.
+    The menu bars utilize the ButtonO class.
 
 */
 MenuO menu;
@@ -191,7 +191,7 @@ MenuO menu;
     
     The default font is raylib font.
     
-    The menu bars untilize the ButtonP class.
+    The menu bars utilize the ButtonP class.
 
 */
 MenuP menu;
