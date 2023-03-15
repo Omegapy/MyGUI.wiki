@@ -92,4 +92,243 @@ ButtonR -Public Variables-
         rect.y + (rect.height - textSize.y) / 2
     };
 ~~~
+-----------------------------------------------------------------------------------------------------------------------------
+ButtonR -Constructors-  
+-----------------------------------------------------------------------------------------------------------------------------
 
+~~~c++
+    /*---------------------------------------------------
+
+        Default construtor (empty)
+        - raylib default font
+
+     ----------------------------------------------------*/
+    ButtonR();
+
+    /*---------------------------------------------------
+
+        Constructor-1
+        - raylib default font
+        text, position
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y);
+
+    /*------------------------------------------------------------
+
+        Constructor-2
+        - raylib default font
+        text, position, font size
+
+        Note: the font size will modify the size of the button
+
+     -------------------------------------------------------------*/
+    ButtonR(string text, float x, float y, float fontSize);
+
+    /*---------------------------------------------------
+
+        Constructor-3
+        - raylib default font
+        text, position, font size, font color, 
+        button color
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, float fontSize, Color fontColor, Color btnColor);
+
+    /*---------------------------------------------------
+
+        Constructor-4
+        - raylib default font
+        text, position, font size, font color,
+        button color, border color
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, float fontSize, Color fontColor, Color btnColor, Color borderColor);
+
+    /*---------------------------------------------------
+
+        Constructor-5
+        - loaded font
+        text, position, font 
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, Font &font);
+
+    /*---------------------------------------------------
+
+        Constructor-6
+        - loaded font
+        text, position, font, font size
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, Font &font, float fontSize);
+
+    /*---------------------------------------------------
+
+        Constructor-7
+        - loaded font
+        text, position, font, font size, font color,
+        button color
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor);
+
+    /*---------------------------------------------------
+
+        Constructor-8
+        - loaded font
+        text, position, font, font size, font color,
+        button color, border color
+
+     ----------------------------------------------------*/
+    ButtonR(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor, Color borderColor);
+
+    /*---------------------------------------------------
+
+        constructor-9
+        - loaded font
+        text, font, font size
+
+     ----------------------------------------------------*/
+    ButtonR(string text, Font &font, float fontSize);
+~~~
+-----------------------------------------------------------------------------------------------------------------------------
+ButtonR -Accessors and Mutators-
+-----------------------------------------------------------------------------------------------------------------------------
+
+~~~c++
+    //----------------------------------------------------------------------------------
+    //----------------------------------------------------------------------------------
+
+    // Accessors Methods
+    //----------------------------------------------------------------------------------
+    
+
+    /*----------------------------------------------------
+
+        draw button
+        Not inherited by child classes
+
+     -----------------------------------------------------*/
+    virtual void draw();
+
+
+    //----------------------------------------------------------------------------------
+    //----------------------------------------------------------------------------------
+
+    // Mutators Methods
+    //---------------------------------------------------------------------------------
+
+
+     /*----------------------------------------------------------
+
+        Builds the botton,
+        computes size from the font size and length of the text
+
+     -----------------------------------------------------------*/
+    void buildBtn();
+
+
+    /*----------------------------------------------------
+
+        Updates button
+
+     -----------------------------------------------------*/
+    int update();
+
+    //---------------------------------------------------------------------------------- Text and font
+
+
+    /*----------------------------------------------------
+
+        Sets font and
+        Resizes button to fit text
+        isRayFont = false;
+
+     -----------------------------------------------------*/
+    void setFont(Font font);
+
+    /*----------------------------------------------------
+
+        Sets font size and
+        Resizes button to fit text
+        Takes a string
+
+     -----------------------------------------------------*/
+    void setFontSize(float fontSize);
+
+    /*----------------------------------------------------
+
+        Sets font size and
+        does NOT resizes button to fit text
+        Takes a string
+
+     -----------------------------------------------------*/
+    void setFontSizeNoResize(float fontSize);
+
+    /*----------------------------------------------------
+
+        Sets text and
+        Resizes button to fit text
+        Takes a string
+
+     -----------------------------------------------------*/
+    void setText(string text);
+
+    /*----------------------------------------------------
+
+        Sets text and
+        does NOT resizes button to fit text
+        Takes a string
+
+        It will reset Text position to the center of the
+        button
+
+     -----------------------------------------------------*/
+    void setTextNoResize(string text);
+
+    /*----------------------------------------------------
+
+         Sets text position
+         does NOT resizes button to fit text
+
+     -----------------------------------------------------*/
+    void setTextPosition(float x, float y);
+
+    //---------------------------------------------------------------------------------- Button
+   
+    /*----------------------------------------------------
+
+       Sets the button position in the screen
+       Also moves the border and shadow
+
+       It will reset Text position to the center of the
+       button
+
+     -----------------------------------------------------*/
+    void setBtnPosition(float btnX, float btnY);
+
+    /*----------------------------------------------------
+
+        Sets sizes of the button,
+        does not resise fonts
+
+     -----------------------------------------------------*/
+    void setBtnSize(float btnWidth, float btnHeight);
+
+    //---------------------------------------------------------------------------------- Shadow
+
+    /*----------------------------------------------------
+
+        Sets shadow position
+
+     -----------------------------------------------------*/
+    void setShadowPos(float x, float y);
+
+    /*----------------------------------------------------
+
+        Sets shadow size.
+
+     -----------------------------------------------------*/
+    void setShadowSize(float width, float height);
+~~~
