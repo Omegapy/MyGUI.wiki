@@ -4,6 +4,9 @@ MyGui -Gui-Button-Menu-
 MyGui a C++ program using the raylib library which features buttons and a menu for graphical user interface (GUI).  
 Named MyGui, the program offers a wide range of functions while keeping the coding process simple.
 
+![image](https://user-images.githubusercontent.com/121726699/225181590-592d8a24-290f-43b6-b103-2388be6390e0.png)
+
+
 Alejandro (Alex) Ricciardi  
 created date: 02/08/2023  
 Initialized with MyRaylibTemplate  
