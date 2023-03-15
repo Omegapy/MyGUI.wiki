@@ -4,7 +4,7 @@ MenuO Class Description
 
  --- MenuO ---
 
-![RectMenus](https://user-images.githubusercontent.com/121726699/225180118-9cc09e2d-c7ce-442b-a710-4fd5671d51f7.PNG)
+![RoundMenus](https://user-images.githubusercontent.com/121726699/225180247-12b3e53e-2a3d-42ef-9fcf-1b03945a1934.PNG)
 
     The MenuO class creates static-size menu objects,
     window-resized-not-responsive menus.
