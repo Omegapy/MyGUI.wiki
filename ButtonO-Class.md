@@ -4,6 +4,8 @@ ButtonO Class Description
 
 -- ButtonO --
 
+![RoundBtn](https://user-images.githubusercontent.com/121726699/225179402-0d2b36bb-d225-41fd-a39e-dbae2bbadf65.PNG)
+
     The ButtonO class creates a rounded edges rectangle shaped static-size button, window-resized-not-responsive button.
 
     The button size is computed from the font size and length of the text;
@@ -21,10 +23,7 @@ ButtonO Class Description
 
     The default font is raylib font.
 
-    Child class of ButtonR class
-
-![RoundBtn](https://user-images.githubusercontent.com/121726699/225179402-0d2b36bb-d225-41fd-a39e-dbae2bbadf65.PNG)
-
+    Child class of ButtonR class.
 
 -----------------------------------------------------------------------------------------------------------------------------
 ButtonO -Public Variables-
