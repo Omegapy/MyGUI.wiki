@@ -3,7 +3,7 @@
 MyGui     Gui-Button-Menu 
 -----------------------------------------------------------------------------------------------------------------------------
 
-MyGui a C++ program using the raylib library which features buttons and a menu for graphical user interface (GUI). 
+MyGui a c++ program using the raylib library which features buttons and menu-bars for graphical user interface (GUI). 
 Named MyGui, the program offers a wide range of functions while keeping the coding process simple.
 
 Alejandro (Alex) Ricciardi  
@@ -28,13 +28,13 @@ Project description:
 
 The project contains My Gui-Button-Menu classes in c++ and the raylib library.
 
-<p align="center">
- <img width="150" height="75"src="https://user-images.githubusercontent.com/121726699/215300372-34bd2249-3a93-49cf-a213-71ddeb2f0a62.png">
-</p>
-
 -----------------------------------------------------------------------------------------------------------------------------
 Buttons
+-----------------------------------------------------------------------------------------------------------------------------
 
+ButtonR Class  
+
+![RectBtn](https://user-images.githubusercontent.com/121726699/225180000-a1135af7-fbd6-4978-8743-9be723408626.PNG)
 ~~~c++
 /*
    -- ButtonR --
@@ -60,6 +60,12 @@ Buttons
 */
 ButtonR button;
 ~~~
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+ButtonO Class  
+![RoundBtn](https://user-images.githubusercontent.com/121726699/225179402-0d2b36bb-d225-41fd-a39e-dbae2bbadf65.PNG)
+
 ~~~c++
 /*
     -- ButtonO --
@@ -86,6 +92,12 @@ ButtonR button;
 */
 ButtonO button;
 ~~~
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+ButtonP Class  
+![ImageBtn](https://user-images.githubusercontent.com/121726699/225179899-d7ec3cee-9f5f-4cb2-9137-b95b9f0dd1a9.PNG)
+
 ~~~c++
 /*
     -- ButtonP --
@@ -110,6 +122,10 @@ ButtonP button;
 
 -----------------------------------------------------------------------------------------------------------------------------
 Menus
+-----------------------------------------------------------------------------------------------------------------------------
+
+MenuR Class  
+![RectMenus](https://user-images.githubusercontent.com/121726699/225180118-9cc09e2d-c7ce-442b-a710-4fd5671d51f7.PNG)
 
 ~~~c++
 /*
@@ -142,6 +158,11 @@ Menus
 MenuR menu;
 ~~~
 
+-----------------------------------------------------------------------------------------------------------------------------
+
+MenuO Class  
+![RoundMenus](https://user-images.githubusercontent.com/121726699/225180247-12b3e53e-2a3d-42ef-9fcf-1b03945a1934.PNG)
+
 ~~~c++
 /*
     --- MenuO ---
@@ -172,6 +193,11 @@ MenuR menu;
 */
 MenuO menu;
 ~~~
+-----------------------------------------------------------------------------------------------------------------------------
+
+MenuP Class  
+![Menus](https://user-images.githubusercontent.com/121726699/225180506-654a8584-59a7-4ab5-ae16-02f88c6884d9.PNG)
+
 ~~~c++
 /*
     --- MenuP ---
