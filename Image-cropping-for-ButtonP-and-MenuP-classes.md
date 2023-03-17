@@ -1,8 +1,8 @@
 ***
-Image How To ButtonP Class  
+How to correctly crop an image for the ButtonP and MenuP classes.  
 You want to use .png images:heavy_exclamation_mark:
 ***
-**ButtonP Class utilizes the image size to calculate the button size.**  
+**ButtonP and MenuP classes utilize the image size to calculate the button and bar sizes.**  
 
 For example, the following .png image has a size of 323 by 323:
 <p align="center">
